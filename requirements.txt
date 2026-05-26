@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+numpy
+pandas
+matplotlib
+scikit-learn
+sentence-transformers
+tensorflow
+joblib
+scipy
+pdfplumber
+google-generativeai
+python-multipart
+pydantic
+gdown
